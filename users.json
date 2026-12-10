@@ -3,8 +3,8 @@
     {
       "current_bridge": 18,
       "device_id": "{e55fc5df-6f45-11f1-980b-806e6f6e6963}",
-      "expires_at": "2027-01-09",
-      "expires_at_unix": 1799523028,
+      "expires_at": null,
+      "expires_at_unix": 0,
       "first_opened_at": "2026-12-10 19:03",
       "hours_played": 0,
       "id": "user_001",
@@ -13,9 +13,9 @@
       "max_bridge": 142,
       "name": "لاعب جديد #1",
       "plan_days": 0,
-      "plan_index": 1,
-      "plan_label": "مفعّل (متبقي: 30 يوم و 0 ساعة)",
-      "status": "active"
+      "plan_index": 0,
+      "plan_label": "بدون خطة / متوقف (0)",
+      "status": "inactive"
     }
   ]
 }
