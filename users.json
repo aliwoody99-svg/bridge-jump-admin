@@ -1,10 +1,10 @@
 {
   "users": [
     {
-      "current_bridge": 21,
+      "current_bridge": 22,
       "device_id": "{e55fc5df-6f45-11f1-980b-806e6f6e6963}",
       "expires_at": "2026-12-10",
-      "expires_at_unix": 1796934233,
+      "expires_at_unix": 1796934238,
       "first_opened_at": "2026-12-10 19:03",
       "hours_played": 0,
       "id": "user_001",
