@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "name": "مستخدم جديد #1",
+      "status": "active",
+      "plan_days": 30,
+      "plan_label": "30 يوم (شهر)",
+      "expires_at": "2027-01-09",
+      "hours_played": 2.5,
+      "max_bridge": 14,
+      "is_new": false
+    },
+    {
+      "id": "user_002",
+      "name": "مستخدم مقفول #2",
+      "status": "banned",
+      "plan_days": 0,
+      "plan_label": "حظر نهائي",
+      "expires_at": null,
+      "hours_played": 0.0,
+      "max_bridge": 0,
+      "is_new": true
+    }
+  ]
+}
