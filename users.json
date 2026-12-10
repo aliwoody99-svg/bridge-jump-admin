@@ -1,28 +1,6 @@
 {
-  "users": [
-    {
-      "id": "user_001",
-      "device_id": "PUT_REAL_DEVICE_ID_1_HERE",
-      "name": "مستخدم جديد #1",
-      "status": "active",
-      "plan_days": 30,
-      "plan_label": "30 يوم (شهر)",
-      "expires_at": "2027-01-09",
-      "hours_played": 2.5,
-      "max_bridge": 14,
-      "is_new": false
-    },
-    {
-      "id": "user_002",
-      "device_id": "PUT_REAL_DEVICE_ID_2_HERE",
-      "name": "مستخدم مقفول #2",
-      "status": "banned",
-      "plan_days": 0,
-      "plan_label": "حظر نهائي",
-      "expires_at": null,
-      "hours_played": 0.0,
-      "max_bridge": 0,
-      "is_new": true
-    }
-  ]
+  "action": "check_or_register",
+  "current_bridge": 1,
+  "device_id": "{e55fc5df-6f45-11f1-980b-806e6f6e6963}",
+  "max_bridge": 124
 }
