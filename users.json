@@ -4,7 +4,7 @@
       "current_bridge": 21,
       "device_id": "{e55fc5df-6f45-11f1-980b-806e6f6e6963}",
       "expires_at": "2026-12-10",
-      "expires_at_unix": 1796929526,
+      "expires_at_unix": 1796930253,
       "first_opened_at": "2026-12-10 19:03",
       "hours_played": 0,
       "id": "user_001",
@@ -14,7 +14,7 @@
       "name": "لاعب جديد #1",
       "plan_days": 0,
       "plan_index": 0,
-      "plan_label": "مفعّل (متبقي: 1 دقيقة)",
+      "plan_label": "مفعّل (متبقي: 5 دقيقة)",
       "status": "active"
     }
   ]
