@@ -3,8 +3,8 @@
     {
       "current_bridge": 23,
       "device_id": "{e55fc5df-6f45-11f1-980b-806e6f6e6963}",
-      "expires_at": "2027-01-10",
-      "expires_at_unix": 1799612508,
+      "expires_at": "2027-01-12",
+      "expires_at_unix": 1799785308,
       "first_opened_at": "2026-12-10 19:03",
       "hours_played": 0,
       "id": "user_001",
@@ -14,7 +14,7 @@
       "name": "جهاز #1",
       "plan_days": 0,
       "plan_index": 1,
-      "plan_label": "مفعّل (متبقي: 30 يوم و 23 ساعة)",
+      "plan_label": "مفعّل (متبقي: 32 يوم و 23 ساعة)",
       "status": "active"
     }
   ]
