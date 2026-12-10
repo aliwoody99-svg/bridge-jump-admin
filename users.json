@@ -2,6 +2,7 @@
   "users": [
     {
       "id": "user_001",
+      "device_id": "PUT_REAL_DEVICE_ID_1_HERE",
       "name": "مستخدم جديد #1",
       "status": "active",
       "plan_days": 30,
@@ -13,6 +14,7 @@
     },
     {
       "id": "user_002",
+      "device_id": "PUT_REAL_DEVICE_ID_2_HERE",
       "name": "مستخدم مقفول #2",
       "status": "banned",
       "plan_days": 0,
