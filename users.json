@@ -3,8 +3,8 @@
     {
       "current_bridge": 23,
       "device_id": "{e55fc5df-6f45-11f1-980b-806e6f6e6963}",
-      "expires_at": "2026-12-11",
-      "expires_at_unix": 1797020649,
+      "expires_at": "2027-01-09",
+      "expires_at_unix": 1799526108,
       "first_opened_at": "2026-12-10 19:03",
       "hours_played": 0,
       "id": "user_001",
@@ -13,8 +13,8 @@
       "max_bridge": 142,
       "name": "جهاز #1",
       "plan_days": 0,
-      "plan_index": 0,
-      "plan_label": "مفعّل (متبقي: 1 يوم و 0 ساعة)",
+      "plan_index": 1,
+      "plan_label": "مفعّل (متبقي: 30 يوم و 0 ساعة)",
       "status": "active"
     }
   ]
